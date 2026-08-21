@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "project": "project-13138473",
+  "generated_at": "2026-08-21 14:23:34",
+  "chrome": "E:\\playwright-browsers\\chromium-1187\\chrome-win\\chrome.exe",
+  "routes": [
+    "/",
+    "/about",
+    "/category/action",
+    "/category/campus",
+    "/category/fantasy",
+    "/category/mystery",
+    "/category/romance",
+    "/category/urban",
+    "/contact",
+    "/detail/blazing-ace",
+    "/detail/college-war",
+    "/detail/demon-king-returns",
+    "/detail/glass-butterfly",
+    "/detail/iron-fist-rank",
+    "/detail/midnight-diner",
+    "/detail/neon-crossing",
+    "/detail/perfect-secretary",
+    "/detail/rooftop-whisper",
+    "/detail/shadow-assassin",
+    "/detail/silent-witness",
+    "/detail/soul-blacksmith",
+    "/detail/spring-confession",
+    "/detail/starlight-letter"
+  ],
+  "route_count": 23,
+  "missing_assets": [],
+  "warnings": [
+    "缺失的非关键本地资源：/vite.svg"
+  ]
+}
